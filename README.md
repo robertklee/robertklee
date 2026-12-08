@@ -1,8 +1,8 @@
 # Hi, I'm Robert 👋
 
-**Senior Software Engineer at Microsoft · Azure AI Search · Redmond, WA**
+**Technical Lead | Senior Software Engineer at Microsoft · Azure AI Search · Redmond, WA**
 
-I build retrieval systems that help enterprise AI find the right evidence at **billion-vector scale**. I'm the **technical lead for a team of five engineers and scientists** building a new vector-search diversity capability, owning technical direction and delivery from algorithm analysis and distributed architecture through cross-team alignment and hands-on implementation.
+I build retrieval systems that help enterprise AI find the right evidence at **billion-vector scale**. I'm the **technical lead for a team of six engineers and scientists** building a new vector-search diversity capability, owning technical direction and delivery from algorithm analysis and distributed architecture through cross-team alignment and hands-on implementation.
 
 [Website & interactive demos](https://www.robertkl.com/) · [Experience](https://www.robertkl.com/#profile-experience) · [LinkedIn](https://www.linkedin.com/in/robert-k-lee/)
 
